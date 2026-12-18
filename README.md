@@ -1,7 +1,7 @@
 # Uzebox Project information:
 
-Uzebox is an open Console based on the AVR 644 running at 28.6363MHz (8 times NTSC clock).
-It generated NTSC signal based on AD725 chip, but there are hardware variants for other TV systems.
+Uzebox is an open Console based on the AVR644 running at 28.6363MHz (8 times NTSC clock).
+It generates NTSC signal based on AD725 chip, but there are hardware variants for other TV systems.
 Please visit https://uzebox.org/ for more information.
 The open source code of the project is hosted on https://github.com/uzebox/uzebox
 
